@@ -40,7 +40,7 @@ Use Salesforce Multi-Framework to build apps using industry-standard UI framewor
 - [Style Your Apps](pages/docs/platform/multiframework/guide/mfw-styling.md)
 - [Test Your App](pages/docs/platform/multiframework/guide/mfw-testing.md)
 - [Use Third-Party JavaScript Libraries](pages/docs/platform/multiframework/guide/mfw-third-party-libraries.md)
-- [Embed Your App in Salesforce with Microfrontends (Beta)](pages/docs/platform/multiframework/guide/mfw-ui-embedding.md)
+- [Embed Your App in Salesforce with Microfrontends](pages/docs/platform/multiframework/guide/mfw-ui-embedding.md)
 - [Salesforce Multi-Framework Overview](pages/docs/platform/multiframework/guide/multiframework-overview.md)
 - [Integrate Agentforce Conversation Client](pages/docs/platform/multiframework/guide/reactdev-acc.md)
 
